@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estética Nubia Melo | Estética, Micropigmentação e Salão no Humaitá, Porto Alegre</title>
+<meta name="description" content="Maquiagem, penteados, micropigmentação, extensão de cílios, unhas e cabelos no Humaitá, Porto Alegre. Nota 4,8 no Google. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --off:#FAF8F5; --creme:#F3EFEA; --carvao:#18181B; --ouro:#C59B5F; --ouro-esc:#A67C46;
+  --texto:#3a3631; --suave:#6f675d;
+  --serif:'Cormorant Garamond','Playfair Display',Georgia,serif;
+  --sans:'Plus Jakarta Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --raio:6px; --sombra:0 14px 40px rgba(24,24,27,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--sans);background:var(--off);color:var(--texto);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ouro-esc);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:76px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;color:var(--carvao)}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:14px}
+.lead{color:var(--suave);max-width:58ch}
+.centro{text-align:center}.centro .lead{margin-inline:auto}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font:600 .95rem var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn-ouro{background:linear-gradient(135deg,var(--ouro),var(--ouro-esc));color:#fff}
+.btn-ouro:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(166,124,70,.35)}
+.btn-contorno{border-color:var(--ouro);color:var(--ouro-esc)}
+.btn-contorno:hover{background:var(--ouro);color:#fff}
+.btn-claro{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-claro:hover{border-color:var(--ouro);color:var(--ouro)}
+.btn-sm{padding:10px 20px;font-size:.85rem}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(24,24,27,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(197,155,95,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.logo{text-decoration:none;color:#fff;line-height:1.1}
+.logo b{display:block;font:600 1.35rem var(--serif);letter-spacing:.18em;color:var(--ouro)}
+.logo small{font-size:.68rem;letter-spacing:.08em;color:#cfc8bd}
+.nav-dir{display:flex;align-items:center;gap:18px}
+.ig{color:#e9e2d6;text-decoration:none;font-size:.88rem}
+.ig:hover{color:var(--ouro)}
+
+/* Hero */
+.hero{padding:116px 0 70px;background:var(--off)}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.selo{display:inline-block;padding:7px 16px;border:1px solid var(--ouro);border-radius:999px;font-size:.82rem;font-weight:500;color:var(--ouro-esc);background:var(--creme);margin-bottom:22px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.2rem);margin-bottom:20px}
+.hero p{color:var(--suave);max-width:48ch;margin-bottom:30px}
+.moldura{position:relative;padding:12px;border:1px solid var(--ouro);border-radius:var(--raio);background:var(--creme);box-shadow:var(--sombra)}
+.moldura img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+
+/* Serviços */
+.servicos{background:var(--creme)}
+.grid{display:grid;gap:22px;margin-top:44px}
+.card{background:var(--off);border:1px solid rgba(197,155,95,.35);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-corpo{padding:26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.65rem}
+.card p{color:var(--suave);font-size:.95rem;flex:1}
+.card .btn{align-self:flex-start;margin-top:8px}
+.card-destaque{border-color:var(--ouro-esc)}
+.icone{font-size:1.6rem;color:var(--ouro-esc);line-height:1}
+/* Para adicionar fotos futuras (unhas, penteados, maquiagem), troque o bloco .icone dos cards
+   correspondentes por: <img src="unhas.jpg" alt="Unhas feitas no salão"> */
+
+/* Espaço */
+.espaco{background:var(--carvao);color:#d9d2c6}
+.espaco h2{color:#fff}
+.espaco .wrap{display:grid;gap:40px;align-items:center}
+.espaco .moldura{background:transparent}
+.espaco .moldura img{aspect-ratio:11/10;object-position:center top}
+.lista{list-style:none;margin:26px 0 30px;display:grid;gap:16px}
+.lista li{padding-left:22px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--ouro)}
+.lista strong{color:#fff;font-weight:600}
+
+/* Galeria */
+.galeria{background:var(--off)}
+.fotos{display:grid;gap:16px;margin-top:40px}
+.fotos figure{border-radius:var(--raio);overflow:hidden;border:1px solid rgba(197,155,95,.35)}
+.fotos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fotos .vaga{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--creme);color:var(--suave);font-size:.9rem;text-align:center;padding:20px}
+/* ADICIONE AQUI novas fotos: <figure><img src="unhas.jpg" alt="Unhas"></figure>
+   (unhas.jpg, penteados.jpg, maquiagem.jpg, etc., na mesma pasta do index.html). Substitua os blocos .vaga. */
+
+/* Depoimentos */
+.depo{background:var(--creme)}
+.depoimentos{display:grid;gap:22px;margin-top:44px}
+blockquote{background:var(--off);border-radius:var(--raio);padding:30px;border-top:3px solid var(--ouro);box-shadow:0 6px 22px rgba(24,24,27,.06);display:flex;flex-direction:column;gap:16px}
+.estrelas{color:var(--ouro);letter-spacing:3px;font-size:1.1rem}
+blockquote p{font:italic 500 1.2rem/1.5 var(--serif);color:var(--carvao)}
+blockquote cite{font-style:normal;font-weight:600;font-size:.9rem;color:var(--ouro-esc)}
+.nota{margin-top:30px;color:var(--suave);font-size:.9rem}
+
+/* Contato */
+.contato{background:var(--carvao);color:#d9d2c6}
+.contato h2{color:#fff}
+.contato .wrap{display:grid;gap:36px}
+.info{display:grid;gap:20px;margin:26px 0}
+.info dt{font:600 1.25rem var(--serif);color:var(--ouro)}
+.info dd{color:#e6dfd3}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.mapa{border:1px solid var(--ouro);border-radius:var(--raio);overflow:hidden;min-height:340px}
+.mapa iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+footer{background:#0f0f11;color:#9a9286;text-align:center;padding:26px 20px;font-size:.82rem}
+
+/* WhatsApp flutuante */
+.flutua{position:fixed;right:18px;bottom:18px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25a85a;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .25s}
+.flutua:hover{transform:scale(1.08)}
+.flutua svg{width:28px;height:28px;fill:#fff}
+
+@media(min-width:720px){
+  .grid,.depoimentos{grid-template-columns:repeat(2,1fr)}
+  .fotos{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:960px){
+  section{padding:104px 0}
+  .hero{padding:150px 0 100px}
+  .hero .wrap{grid-template-columns:1.05fr .95fr;gap:64px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .depoimentos{grid-template-columns:repeat(3,1fr)}
+  .espaco .wrap{grid-template-columns:1fr 1fr;gap:70px}
+  .contato .wrap{grid-template-columns:1fr 1.1fr;gap:60px}
+}
+@media(max-width:560px){
+  .ig{display:none}
+  .logo b{font-size:1.15rem}
+  .logo small{font-size:.6rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="Estética Nubia Melo"><b>NUBIA MELO</b><small>Estética &amp; Micropigmentação</small></a>
+    <div class="nav-dir">
+      <a class="ig" href="https://instagram.com/esteticanubiamelo" target="_blank" rel="noopener">@esteticanubiamelo</a>
+      <a class="btn btn-ouro btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Est%C3%A9tica%20Nubia%20Melo%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar horário</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="selo">★ 4,8 no Google | 144 avaliações reais</span>
+      <h1>Realce sua beleza natural com atendimento impecável no Humaitá</h1>
+      <p>Maquiagem, penteados, micropigmentação, cílios, unhas e cabelos em um só lugar, com horário respeitado e equipe acolhedora.</p>
+      <a class="btn btn-ouro" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Est%C3%A9tica%20Nubia%20Melo%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar meu horário pelo WhatsApp</a>
+    </div>
+    <div class="moldura">
+      <!-- FOTO: fachada -->
+      <img src="fachada.jpg" alt="Fachada da Estética Nubia Melo, em preto fosco e branco com detalhes dourados, no Humaitá" width="800" height="600">
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="centro">
+      <h2>Nossos serviços</h2>
+      <p class="lead">Escolha o serviço e fale direto com a equipe para marcar o seu horário.</p>
+    </div>
+    <div class="grid">
+      <article class="card card-destaque">
+        <!-- FOTO: cilios -->
+        <img src="cilios.jpg" alt="Extensão de cílios feita na Estética Nubia Melo" loading="lazy">
+        <div class="card-corpo">
+          <h3>Extensão de Cílios</h3>
+          <p>Olhar marcante com técnica impecável, fios leves e acabamento que valoriza o seu formato de olho.</p>
+          <a class="btn btn-ouro btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Quero%20agendar%20Extens%C3%A3o%20de%20C%C3%ADlios." target="_blank" rel="noopener">Agendar cílios</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-corpo">
+          <span class="icone" aria-hidden="true">✦</span>
+          <h3>Micropigmentação</h3>
+          <p>Sobrancelhas e lábios com naturalidade, para acordar com o rosto sempre alinhado.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Quero%20agendar%20Micropigmenta%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar micropigmentação</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-corpo">
+          <span class="icone" aria-hidden="true">✦</span>
+          <h3>Maquiagem &amp; Penteados</h3>
+          <p>Produções completas para casamentos, formaturas, aniversários e eventos.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Quero%20agendar%20Maquiagem%20e%20Penteado." target="_blank" rel="noopener">Agendar produção</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-corpo">
+          <span class="icone" aria-hidden="true">✦</span>
+          <h3>Nails: unhas pé e mão</h3>
+          <p>Cuidado, agilidade e acabamento perfeito, com atendimento rápido e caprichado.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Quero%20agendar%20Unhas%20(p%C3%A9%20e%20m%C3%A3o)." target="_blank" rel="noopener">Agendar unhas</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-corpo">
+          <span class="icone" aria-hidden="true">✦</span>
+          <h3>Corte &amp; Cabelos</h3>
+          <p>Cortes modernos, hidratação e finalização para o seu dia a dia ou para uma ocasião especial.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Quero%20agendar%20Corte%20e%20Cabelos." target="_blank" rel="noopener">Agendar cabelo</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-corpo">
+          <span class="icone" aria-hidden="true">✦</span>
+          <h3>Estética Facial &amp; Cuidados</h3>
+          <p>Protocolos personalizados para cuidar da pele de acordo com a sua necessidade.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Quero%20agendar%20Est%C3%A9tica%20Facial." target="_blank" rel="noopener">Agendar cuidado facial</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NOSSO ESPAÇO -->
+<section class="espaco" id="espaco">
+  <div class="wrap">
+    <div class="moldura">
+      <!-- FOTO: salão -->
+      <img src="salao.jpg" alt="Interior do salão com lustre de cristal, parede de tijolos e bancada branca iluminada" loading="lazy">
+    </div>
+    <div>
+      <h2>Nosso espaço</h2>
+      <p>Lustre de cristal, parede de tijolos em tons terrosos e bancada iluminada: um ambiente pensado para você relaxar enquanto cuida de si.</p>
+      <ul class="lista">
+        <li><strong>Ambiente climatizado</strong> e confortável em qualquer estação.</li>
+        <li><strong>Pontualidade</strong> no atendimento, com respeito ao seu horário.</li>
+        <li><strong>Equipe acolhedora</strong>, liderada por empreendedoras que cuidam de cada detalhe.</li>
+      </ul>
+      <a class="btn btn-claro" href="#contato">Ver como chegar</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA DE RESULTADOS -->
+<section class="galeria" id="resultados">
+  <div class="wrap">
+    <div class="centro">
+      <h2>Resultados</h2>
+      <p class="lead">Trabalhos feitos aqui, no Humaitá.</p>
+    </div>
+    <div class="fotos">
+      <figure><img src="cilios.jpg" alt="Resultado de extensão de cílios" loading="lazy"></figure>
+      <!-- ADICIONE AQUI: foto de unhas (ex.: unhas.jpg) -->
+      <figure class="vaga">Em breve: unhas</figure>
+      <!-- ADICIONE AQUI: foto de penteados e maquiagem (ex.: penteados.jpg) -->
+      <figure class="vaga">Em breve: penteados e maquiagem</figure>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo" id="depoimentos">
+  <div class="wrap">
+    <div class="centro">
+      <h2>O que dizem nossas clientes</h2>
+      <p class="lead">Avaliações reais deixadas no Google Maps.</p>
+    </div>
+    <div class="depoimentos">
+      <blockquote>
+        <span class="estrelas" aria-label="5 estrelas">★★★★★</span>
+        <p>“Sempre faço meus procedimentos de beleza com essas maravilhosas. Núbia arrasou no meu último penteado e make para o aniversário de 60 anos do meu esposo, recebi muitos elogios. As meninas das unhas também são top!”</p>
+        <cite>Luciane Silva de Lima Flores</cite>
+      </blockquote>
+      <blockquote>
+        <span class="estrelas" aria-label="5 estrelas">★★★★★</span>
+        <p>“Sempre me sinto tão bem, ambiente excelente, profissionais acolhedores. O atendimento é sempre impecável, respeitam os horários, muito profissional. Rápido, eficiente e sem perder a qualidade.”</p>
+        <cite>Ana Paula Brasil Dutra</cite>
+      </blockquote>
+      <blockquote>
+        <span class="estrelas" aria-label="5 estrelas">★★★★★</span>
+        <p>“Maravilhosas, Rosa e Liane. Cheguei no salão sem hora marcada, conseguiram me atender com muita agilidade e capricho (unhas pé e mão). Voltarei!”</p>
+        <cite>Diovana Pereira</cite>
+      </blockquote>
+    </div>
+    <p class="nota centro">★ 4,8 no Google, com 144 avaliações reais.</p>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Localização, horários e contato</h2>
+      <dl class="info">
+        <div><dt>Endereço</dt><dd>Av. Amynthas Jacques de Moraes, 245<br>Humaitá, Porto Alegre - RS, 90245-050</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sábado, a partir das 09:30</dd></div>
+      </dl>
+      <div class="botoes">
+        <a class="btn btn-ouro" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Est%C3%A9tica%20Nubia%20Melo%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">WhatsApp (51) 99601-3530</a>
+        <a class="btn btn-claro" href="https://instagram.com/esteticanubiamelo" target="_blank" rel="noopener">Instagram @esteticanubiamelo</a>
+      </div>
+    </div>
+    <div class="mapa">
+      <iframe title="Mapa da Estética Nubia Melo no Humaitá, Porto Alegre" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Av.+Amynthas+Jacques+de+Moraes,+245+-+Humait%C3%A1,+Porto+Alegre+-+RS,+90245-050&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© Estética Nubia Melo · Humaitá, Porto Alegre - RS</footer>
+
+<!-- WhatsApp flutuante -->
+<a class="flutua" href="https://wa.me/5551996013530?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Est%C3%A9tica%20Nubia%20Melo%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.4.7 4.7 1.9 6.600L3 29l6.800-1.800c1.800 1 3.900 1.500 6.100 1.500 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm0 23.300c-1.900 0-3.800-.5-5.400-1.500l-.4-.2-4 1.100 1.100-3.900-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.400 10.200 10.200 5.500 16 5.500s10.600 4.700 10.600 10.400S21.800 26.300 16 26.300zm5.800-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.800 3.800 0 0 0-1.200 2.800c0 1.700 1.200 3.300 1.400 3.500s2.400 3.700 5.800 5.100c2.100.9 2.900.9 4 .8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg>
+</a>
+</body>
+</html>
